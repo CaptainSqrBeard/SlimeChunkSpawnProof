@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Slime.class)
 public class SlimeSpawnMixin {
-    @Inject(method = "checkSlimeSpawnRules", at = @At("RETURN"), cancellable = true)
+    @Inject(method = "checkSlimeSpawnRules", at = @At("RETURN"), cancellable = true, order = 900)
     private static void slimechunkspawnproof$checkSlimeSpawnRules(
             EntityType<Slime> slime,
             LevelAccessor level,
